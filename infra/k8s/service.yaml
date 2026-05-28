@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: lively-bohr-d538e2163a-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: lively-bohr-d538e2163a
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
